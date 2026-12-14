@@ -1,7 +1,7 @@
 
 import { useState, useEffect } from 'react'
 import { ArrowLeft } from 'lucide-react'
-import nanoLogo from '/public/nano-logo.webp'
+import nanoLogo from '/nano-logo.webp'
 
 function Header() {
   const [scrolled, setScrolled] = useState(false)
