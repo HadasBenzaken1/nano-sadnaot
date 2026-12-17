@@ -16,7 +16,7 @@ function App() {
       </main>
       <Footer />
       <PromoPosterPopup
-        imageSrc="/road-safety-workshop.JPG"
+        imageSrc="/winter-workshop.jpeg"
         alt="פרוספקט סדנת זהירות בדרכים"
         dialogLabel="פרוספקט סדנת זהירות בדרכים"
       />
